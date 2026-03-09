@@ -167,7 +167,7 @@ const SectionHeader = ({ label, title, sub, color = "red" }: { label: string; ti
       }`} />
       {label}
     </div>
-    <h2 className="font-display text-4xl sm:text-6xl md:text-8xl font-black text-white tracking-tighter leading-none uppercase italic mb-5">{title}</h2>
+    <h2 className="font-display text-4xl sm:text-6xl md:text-8xl font-black text-white tracking-tight leading-[0.92] uppercase italic mb-5">{title}</h2>
     {sub && <p className="text-slate-300 text-lg md:text-xl leading-relaxed max-w-3xl font-medium">{sub}</p>}
   </motion.div>
 );
@@ -395,7 +395,7 @@ const StudentMode = () => {
             <div className="absolute bottom-0 left-0 w-96 h-80 rounded-full blur-[120px] bg-red-700/25 pointer-events-none" />
             <div className="relative z-10">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/15 border border-red-500/25 text-[11px] font-black text-red-400 tracking-[0.25em] uppercase mb-6">Shore A</div>
-              <h3 className="font-display text-[14vw] sm:text-[10vw] lg:text-[7vw] font-black text-red-500 tracking-tighter leading-none uppercase italic">BABYLON</h3>
+              <h3 className="font-display text-[14vw] sm:text-[10vw] lg:text-[7vw] font-black text-red-500 tracking-normal leading-[0.92] uppercase italic">BABYLON</h3>
               <p className="text-slate-400 text-base leading-relaxed mt-4 max-w-xs">
                 The system of the world. The group chat making fun of the kid failing AP Calculus. The fake friends who smile in your face but talk behind your back. A culture built on shifting sand.
               </p>
@@ -419,7 +419,7 @@ const StudentMode = () => {
             <div className="absolute bottom-0 right-0 w-96 h-80 rounded-full blur-[120px] bg-emerald-700/20 pointer-events-none" />
             <div className="relative z-10">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-600/15 border border-emerald-500/25 text-[11px] font-black text-emerald-400 tracking-[0.25em] uppercase mb-6">Shore B</div>
-              <h3 className="font-display text-[14vw] sm:text-[10vw] lg:text-[7vw] font-black text-emerald-400 tracking-tighter leading-none uppercase italic">KINGDOM</h3>
+              <h3 className="font-display text-[14vw] sm:text-[10vw] lg:text-[7vw] font-black text-emerald-400 tracking-normal leading-[0.92] uppercase italic">KINGDOM</h3>
               <p className="text-slate-400 text-base leading-relaxed mt-4 max-w-xs">
                 The reality of God's design. Offering words of encouragement to the kid failing class. Taking a leap of faith to FaceTime a friend who just lost their dog and praying for them. A culture built on solid rock.
               </p>
@@ -914,7 +914,7 @@ const FacilitatorMode = () => (
               <div className="inline-flex items-center gap-2 text-[9px] font-black text-amber-500 tracking-[0.4em] uppercase mb-8">
                 <div className="h-px w-8 bg-amber-500" /> Session Recap · March 8, 2026
               </div>
-              <h2 className="font-display text-5xl sm:text-7xl md:text-8xl font-black text-white tracking-tighter leading-none uppercase italic mb-8">
+              <h2 className="font-display text-5xl sm:text-7xl md:text-8xl font-black text-white tracking-tight leading-[0.92] uppercase italic mb-8">
                 RECAP<br/>OF<br/><span className="text-amber-500">INCHES</span>
               </h2>
               <p className="text-slate-300 text-xl leading-relaxed max-w-md">
@@ -951,7 +951,7 @@ const FacilitatorMode = () => (
       <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-20">
           <div className="text-[11px] font-black text-amber-500 tracking-[0.4em] uppercase mb-4">The Architecture</div>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tighter uppercase italic">Run of Show</h2>
+          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tight uppercase italic">Run of Show</h2>
         </motion.div>
         <div className="relative">
           <div className="absolute top-[2.75rem] left-0 right-0 h-px bg-gradient-to-r from-red-600 via-purple-600 to-emerald-500 opacity-30" />
@@ -989,7 +989,7 @@ const FacilitatorMode = () => (
       <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-20">
           <div className="text-[11px] font-black text-amber-500 tracking-[0.4em] uppercase mb-4">Highlights</div>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tighter uppercase italic">Key Moments</h2>
+          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tight uppercase italic">Key Moments</h2>
         </motion.div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {[
@@ -1022,7 +1022,7 @@ const FacilitatorMode = () => (
       <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-16">
           <div className="text-[11px] font-black text-amber-500 tracking-[0.4em] uppercase mb-4">The Archive</div>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tighter uppercase italic mb-4">Materials</h2>
+          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tight uppercase italic mb-4">Materials</h2>
         </motion.div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
           {[
@@ -1163,7 +1163,7 @@ const InteractiveBridge = () => {
             <span className="text-[11px] font-black tracking-[0.35em] uppercase text-purple-400">The Bridge Principle</span>
             <div className="h-px w-12 bg-purple-500/60" />
           </div>
-          <h2 className="font-display text-5xl md:text-7xl font-black text-white tracking-tighter uppercase italic leading-none">
+          <h2 className="font-display text-5xl md:text-7xl font-black text-white tracking-tight uppercase italic leading-[0.92]">
             Kingdom People<br/><span className="text-red-500">Inside Babylon</span>
           </h2>
           <p className="mt-4 text-slate-300 text-base max-w-xl mx-auto leading-relaxed">
@@ -1433,14 +1433,14 @@ export default function Index() {
               <div className="h-px w-12 bg-white/10" />
             </div>
             <div className="flex items-center justify-center gap-6">
-              <span className="font-display text-[5vw] md:text-5xl font-black italic text-red-600/80 tracking-tighter uppercase leading-none">BABYLON</span>
+              <span className="font-display text-[5vw] md:text-5xl font-black italic text-red-600/80 tracking-normal uppercase leading-tight">BABYLON</span>
               <div className="w-px h-12 bg-white/10 shrink-0" />
-              <span className="font-display text-[5vw] md:text-5xl font-black italic text-emerald-500/80 tracking-tighter uppercase leading-none">KINGDOM</span>
+              <span className="font-display text-[5vw] md:text-5xl font-black italic text-emerald-500/80 tracking-normal uppercase leading-tight">KINGDOM</span>
             </div>
           </motion.div>
 
           <motion.h1 initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.9, delay: 0.25 }}
-            className="font-display text-[13vw] sm:text-[15vw] md:text-[12rem] font-black tracking-tighter text-white leading-[0.85] mb-6 uppercase italic">
+            className="font-display text-[13vw] sm:text-[15vw] md:text-[12rem] font-black tracking-normal text-white leading-[0.9] mb-6 uppercase italic">
             ACROSS<br/>
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-purple-400 to-emerald-400 inline-block pb-2">TWO WORLDS</span>
           </motion.h1>
@@ -1490,7 +1490,7 @@ export default function Index() {
                   <div className="h-px w-12 bg-amber-500" />
                   <div className="text-[11px] font-black text-amber-500 tracking-[0.35em] uppercase">The Facilitator</div>
                 </div>
-                <h2 className="font-display text-6xl sm:text-8xl md:text-[9rem] font-black text-white tracking-tighter leading-none uppercase italic mb-8">
+                <h2 className="font-display text-6xl sm:text-8xl md:text-[9rem] font-black text-white tracking-normal leading-[0.92] uppercase italic mb-8">
                   ERIC<br/>BROWN<br/><span className="text-slate-700">JR.</span><span className="text-amber-500/60 text-4xl sm:text-5xl md:text-6xl align-baseline ml-3">(EB)</span>
                 </h2>
                 <p className="text-slate-300 text-lg leading-relaxed max-w-md mb-4">
@@ -1518,7 +1518,7 @@ export default function Index() {
                   <BridgeArch className="w-full max-w-[220px] mx-auto text-amber-500/30" />
                   <div className="w-px h-12 bg-amber-500/20 mx-auto" />
                   <div>
-                    <h3 className="font-display text-5xl font-black text-white tracking-tighter uppercase italic mb-1">Victory<br/>Elevate</h3>
+                    <h3 className="font-display text-5xl font-black text-white tracking-tight leading-[0.92] uppercase italic mb-1">Victory<br/>Elevate</h3>
                     <p className="text-[10px] font-black text-amber-500/80 tracking-[0.4em] uppercase">Victory Christian Fellowship · New Castle, DE</p>
                   </div>
                   <div className="pt-4 border-t border-white/5">
